@@ -26,8 +26,8 @@
 "profitMargins": 0.41140997,
 "returnOnEquity": 0.14739999,
 "sector": "Financial Services",
-"trailingEps": 4.21,
-"trailingPE": 5.4394298
+"trailingEps": 4.22,
+"trailingPE": 5.4265404
 },
 "ABEV3": {
 "_em": "2026-12-11",
@@ -36,7 +36,7 @@
 "enterpriseToEbitda": 8.309,
 "industry": "Beverages - Brewers",
 "longName": "Ambev S.A.",
-"marketCap": 239071379456,
+"marketCap": 239071526912,
 "priceToBook": 2.630597,
 "profitMargins": 0.1769,
 "returnOnEquity": 0.17653,
@@ -176,8 +176,8 @@
 "profitMargins": 0.01219,
 "returnOnEquity": 0.086660005,
 "sector": "Industrials",
-"trailingEps": 0.12,
-"trailingPE": 31.083334
+"trailingEps": 0.11,
+"trailingPE": 33.909092
 },
 "ALUP11": {
 "_em": "2026-12-11",
@@ -236,7 +236,7 @@
 "profitMargins": -0.07658,
 "returnOnEquity": -0.17819999,
 "sector": "Consumer Cyclical",
-"trailingEps": -3.56,
+"trailingEps": -3.47,
 "trailingPE": null
 },
 "AMOB3": {
@@ -266,8 +266,8 @@
 "profitMargins": 0.04871,
 "returnOnEquity": 0.11321,
 "sector": "Consumer Defensive",
-"trailingEps": 0.42,
-"trailingPE": 6.6904764
+"trailingEps": 0.52,
+"trailingPE": 5.4038463
 },
 "ARML3": {
 "_em": "2026-12-11",
@@ -296,8 +296,8 @@
 "profitMargins": 0.015420001,
 "returnOnEquity": 0.19313,
 "sector": "Consumer Defensive",
-"trailingEps": 0.89,
-"trailingPE": 11.134831
+"trailingEps": 0.92,
+"trailingPE": 10.771739
 },
 "AUAU3": {
 "_em": "2026-12-11",
@@ -431,8 +431,8 @@
 "profitMargins": 0.21815,
 "returnOnEquity": 0.08355,
 "sector": "Financial Services",
-"trailingEps": 15.9,
-"trailingPE": 3.7710693
+"trailingEps": 15.77,
+"trailingPE": 3.8021557
 },
 "BBAS3": {
 "_em": "2026-12-11",
@@ -446,8 +446,8 @@
 "profitMargins": 0.2133,
 "returnOnEquity": null,
 "sector": "Financial Services",
-"trailingEps": 1.93,
-"trailingPE": 7.9274616
+"trailingEps": 1.89,
+"trailingPE": 8.095239
 },
 "BBDC4": {
 "_em": "2026-12-11",
@@ -476,8 +476,8 @@
 "profitMargins": 0.88225996,
 "returnOnEquity": 0.69745004,
 "sector": "Financial Services",
-"trailingEps": 4.74,
-"trailingPE": 7.424051
+"trailingEps": 4.61,
+"trailingPE": 7.633405
 },
 "BDLL4": {
 "_em": "2026-12-11",
@@ -521,7 +521,7 @@
 "profitMargins": -0.44417,
 "returnOnEquity": null,
 "sector": "Consumer Cyclical",
-"trailingEps": -17.15,
+"trailingEps": -16.45,
 "trailingPE": null
 },
 "BIOM3": {
@@ -551,8 +551,8 @@
 "profitMargins": 0.10945,
 "returnOnEquity": 0.08427,
 "sector": "Healthcare",
-"trailingEps": 1.29,
-"trailingPE": 7.968992
+"trailingEps": 0.83,
+"trailingPE": 12.385542
 },
 "BMEB4": {
 "_em": "2026-12-11",
@@ -566,8 +566,8 @@
 "profitMargins": 0.14701,
 "returnOnEquity": 0.30647,
 "sector": "Financial Services",
-"trailingEps": 8.13,
-"trailingPE": 6.250922
+"trailingEps": 8.17,
+"trailingPE": 6.2203183
 },
 "BMGB4": {
 "_em": "2026-12-11",
@@ -637,12 +637,12 @@
 "industry": "Household & Personal Products",
 "longName": "Bombril S.A.",
 "marketCap": 351688064,
-"priceToBook": -0.22842641,
+"priceToBook": -0.23659307,
 "profitMargins": 0.05154,
 "returnOnEquity": null,
 "sector": "Consumer Defensive",
-"trailingEps": 0.25,
-"trailingPE": 5.4
+"trailingEps": 0.35,
+"trailingPE": 3.857143
 },
 "BPAC11": {
 "_em": "2026-12-11",
@@ -711,7 +711,7 @@
 "enterpriseToEbitda": 5.879,
 "industry": "Chemicals",
 "longName": "Braskem S.A.",
-"marketCap": 1340749824,
+"marketCap": 1362816000,
 "priceToBook": -0.10008781,
 "profitMargins": -0.090299994,
 "returnOnEquity": null,
@@ -731,14 +731,14 @@
 "profitMargins": 0.20173,
 "returnOnEquity": 0.12948,
 "sector": "Financial Services",
-"trailingEps": 3.48,
-"trailingPE": 3.4310343
+"trailingEps": 3.43,
+"trailingPE": 3.4810493
 },
 "BRST3": {
 "_em": "2026-12-11",
 "currentPrice": 2.49,
 "debtToEquity": 153.435,
-"enterpriseToEbitda": 4.011,
+"enterpriseToEbitda": 3.87,
 "industry": "Telecom Services",
 "longName": "Brisanet Serviços de Telecomunicações S.A.",
 "marketCap": 1090638848,
@@ -746,8 +746,8 @@
 "profitMargins": 0.034590002,
 "returnOnEquity": 0.04004,
 "sector": "Communication Services",
-"trailingEps": 0.14,
-"trailingPE": 17.785715
+"trailingEps": 0.15,
+"trailingPE": 16.599998
 },
 "CAMB3": {
 "_em": "2026-12-11",
@@ -806,8 +806,8 @@
 "profitMargins": 0.1104,
 "returnOnEquity": 0.22636999,
 "sector": "Basic Materials",
-"trailingEps": 1.65,
-"trailingPE": 6.909091
+"trailingEps": 1.64,
+"trailingPE": 6.9512196
 },
 "CEAB3": {
 "_em": "2026-12-11",
@@ -851,7 +851,7 @@
 "profitMargins": -0.06612,
 "returnOnEquity": -0.17513001,
 "sector": "Consumer Cyclical",
-"trailingEps": -4.79,
+"trailingEps": -4.68,
 "trailingPE": null
 },
 "CEEB3": {
@@ -877,12 +877,12 @@
 "industry": "Department Stores",
 "longName": "Grazziotin S.A.",
 "marketCap": 534706112,
-"priceToBook": 0.5705518,
+"priceToBook": 0.5633161,
 "profitMargins": 0.09932,
 "returnOnEquity": 0.07567,
 "sector": "Consumer Cyclical",
-"trailingEps": 3.5,
-"trailingPE": 6.002857
+"trailingEps": 3.57,
+"trailingPE": 5.8851542
 },
 "CLSC4": {
 "_em": "2026-12-11",
@@ -892,12 +892,12 @@
 "industry": "Utilities - Regulated Electric",
 "longName": "Centrais Elétricas de Santa Catarina S.A.",
 "marketCap": 6449169920,
-"priceToBook": 1.525283,
+"priceToBook": 1.4698255,
 "profitMargins": 0.07872,
 "returnOnEquity": 0.23577999,
 "sector": "Utilities",
-"trailingEps": 22.21,
-"trailingPE": 7.5281405
+"trailingEps": 24.05,
+"trailingPE": 6.9521832
 },
 "CMIG4": {
 "_em": "2026-12-11",
@@ -911,8 +911,8 @@
 "profitMargins": 0.12455,
 "returnOnEquity": 0.18559,
 "sector": "Utilities",
-"trailingEps": 1.62,
-"trailingPE": 6.759259
+"trailingEps": 1.64,
+"trailingPE": 6.6768293
 },
 "CMIN3": {
 "_em": "2026-12-11",
@@ -922,7 +922,7 @@
 "industry": "Steel",
 "longName": "CSN Mineração S.A.",
 "marketCap": 25925163008,
-"priceToBook": 3.926829,
+"priceToBook": 3.8983052,
 "profitMargins": 0.08226,
 "returnOnEquity": 0.15278,
 "sector": "Basic Materials",
@@ -937,7 +937,7 @@
 "industry": "Education & Training Services",
 "longName": "Cogna Educação S.A.",
 "marketCap": 3409328640,
-"priceToBook": 0.24857435,
+"priceToBook": 0.2521507,
 "profitMargins": 0.06102,
 "returnOnEquity": 0.03343,
 "sector": "Consumer Defensive",
@@ -967,12 +967,12 @@
 "industry": "Utilities - Regulated Electric",
 "longName": "Companhia Paranaense de Energia - COPEL",
 "marketCap": 44069019648,
-"priceToBook": 1.9054956,
+"priceToBook": 1.7746949,
 "profitMargins": 0.12286,
 "returnOnEquity": 0.13766,
 "sector": "Utilities",
-"trailingEps": 1.09,
-"trailingPE": 13.614678
+"trailingEps": 1.18,
+"trailingPE": 12.576272
 },
 "CSAN3": {
 "_em": "2026-12-11",
@@ -1042,12 +1042,12 @@
 "industry": "Textile Manufacturing",
 "longName": "Karsten S.A.",
 "marketCap": 158237056,
-"priceToBook": 2.0818026,
+"priceToBook": 1.4000989,
 "profitMargins": 0.07644,
 "returnOnEquity": 0.70822,
 "sector": "Consumer Cyclical",
-"trailingEps": 9.64,
-"trailingPE": 2.6452281
+"trailingEps": 6.33,
+"trailingPE": 4.028436
 },
 "CTNM4": {
 "_em": "2026-12-11",
@@ -1162,12 +1162,12 @@
 "industry": "Telecom Services",
 "longName": "Desktop S.A.",
 "marketCap": 2348554496,
-"priceToBook": 1.6766268,
+"priceToBook": 1.6774623,
 "profitMargins": 0.060689997,
 "returnOnEquity": 0.06236,
 "sector": "Communication Services",
-"trailingEps": 0.36,
-"trailingPE": 56.11111
+"trailingEps": 0.55,
+"trailingPE": 36.727272
 },
 "DIRR3": {
 "_em": "2026-12-11",
@@ -1181,8 +1181,8 @@
 "profitMargins": 0.17126,
 "returnOnEquity": 0.37907,
 "sector": "Real Estate",
-"trailingEps": 1.59,
-"trailingPE": 5.5031447
+"trailingEps": 1.57,
+"trailingPE": 5.5732484
 },
 "DOHL4": {
 "_em": "2026-12-11",
@@ -1256,7 +1256,7 @@
 "profitMargins": 0.0,
 "returnOnEquity": -0.53535,
 "sector": "Technology",
-"trailingEps": -2.3,
+"trailingEps": -2.4,
 "trailingPE": null
 },
 "ECOR3": {
@@ -1286,8 +1286,8 @@
 "profitMargins": 0.28098,
 "returnOnEquity": 0.23337,
 "sector": "Utilities",
-"trailingEps": 3.24,
-"trailingPE": 7.79321
+"trailingEps": 3.26,
+"trailingPE": 7.745399
 },
 "EKTR4": {
 "_em": "2026-12-11",
@@ -1481,8 +1481,8 @@
 "profitMargins": 0.102139995,
 "returnOnEquity": 0.07751,
 "sector": "Real Estate",
-"trailingEps": 0.87,
-"trailingPE": 3.2068965
+"trailingEps": 0.88,
+"trailingPE": 3.1704545
 },
 "EZTC3": {
 "_em": "2026-12-11",
@@ -1646,8 +1646,8 @@
 "profitMargins": 0.22205,
 "returnOnEquity": 0.15326999,
 "sector": "Consumer Cyclical",
-"trailingEps": 0.62,
-"trailingPE": 5.8064513
+"trailingEps": 0.63,
+"trailingPE": 5.7142854
 },
 "GSHP3": {
 "_em": "2026-12-11",
@@ -1676,8 +1676,8 @@
 "profitMargins": 2.7944,
 "returnOnEquity": null,
 "sector": "Industrials",
-"trailingEps": 7.61,
-"trailingPE": 0.2128778
+"trailingEps": 7.39,
+"trailingPE": 0.21921515
 },
 "HAPV3": {
 "_em": "2026-12-11",
@@ -1766,7 +1766,7 @@
 "profitMargins": -0.38766998,
 "returnOnEquity": -1.03847,
 "sector": "Industrials",
-"trailingEps": -638.55,
+"trailingEps": -704.28,
 "trailingPE": null
 },
 "IGTI11": {
@@ -1811,7 +1811,7 @@
 "profitMargins": -0.061100002,
 "returnOnEquity": -0.05867,
 "sector": "Financial Services",
-"trailingEps": -3.35,
+"trailingEps": -3.33,
 "trailingPE": null
 },
 "ISAE4": {
@@ -1841,8 +1841,8 @@
 "profitMargins": 2.1777,
 "returnOnEquity": 0.18927,
 "sector": "Industrials",
-"trailingEps": 1.69,
-"trailingPE": 7.5798817
+"trailingEps": 1.68,
+"trailingPE": 7.6250005
 },
 "ITUB4": {
 "_em": "2026-12-11",
@@ -1908,16 +1908,16 @@
 "_em": "2026-12-11",
 "currentPrice": 9.65,
 "debtToEquity": 81.476,
-"enterpriseToEbitda": 4.32,
+"enterpriseToEbitda": 4.31,
 "industry": "Real Estate - Development",
 "longName": "JHSF Participações S.A.",
 "marketCap": 6345650176,
-"priceToBook": 0.9541229,
+"priceToBook": 0.8201598,
 "profitMargins": 0.48266,
 "returnOnEquity": 0.29119,
 "sector": "Real Estate",
-"trailingEps": 3.24,
-"trailingPE": 2.978395
+"trailingEps": 3.15,
+"trailingPE": 3.0634918
 },
 "JOPA4": {
 "_em": "2026-12-11",
@@ -1927,12 +1927,12 @@
 "industry": "Packaged Foods",
 "longName": "JOSAPAR Joaquim Oliveira S.A. Participações",
 "marketCap": 190482496,
-"priceToBook": 0.3091084,
+"priceToBook": 0.3034697,
 "profitMargins": 0.01212,
 "returnOnEquity": 0.02954,
 "sector": "Consumer Defensive",
-"trailingEps": 1.4,
-"trailingPE": 12.857143
+"trailingEps": 1.98,
+"trailingPE": 9.090909
 },
 "JSLG3": {
 "_em": "2026-12-11",
@@ -2006,8 +2006,8 @@
 "profitMargins": 0.18017,
 "returnOnEquity": 0.2321,
 "sector": "Real Estate",
-"trailingEps": 1.89,
-"trailingPE": 4.6137567
+"trailingEps": 1.93,
+"trailingPE": 4.518135
 },
 "LEVE3": {
 "_em": "2026-12-11",
@@ -2111,8 +2111,8 @@
 "profitMargins": 0.091709994,
 "returnOnEquity": 0.14354,
 "sector": "Consumer Cyclical",
-"trailingEps": 1.48,
-"trailingPE": 5.918919
+"trailingEps": 1.5,
+"trailingPE": 5.84
 },
 "LUPA3": {
 "_em": "2026-12-11",
@@ -2122,11 +2122,11 @@
 "industry": "Oil & Gas Equipment & Services",
 "longName": "Lupatech S.A.",
 "marketCap": 19116512,
-"priceToBook": -1.7688267,
+"priceToBook": -1.5355377,
 "profitMargins": 0.0,
 "returnOnEquity": -2.74232,
 "sector": "Energy",
-"trailingEps": -246.83,
+"trailingEps": -10.92,
 "trailingPE": null
 },
 "LUXM4": {
@@ -2351,8 +2351,8 @@
 "profitMargins": 0.034140002,
 "returnOnEquity": 0.14747,
 "sector": "Industrials",
-"trailingEps": 1.4,
-"trailingPE": 3.8785713
+"trailingEps": 1.33,
+"trailingPE": 4.0827065
 },
 "MRVE3": {
 "_em": "2026-12-11",
@@ -2411,8 +2411,8 @@
 "profitMargins": 0.45251998,
 "returnOnEquity": 0.23847,
 "sector": "Real Estate",
-"trailingEps": 3.15,
-"trailingPE": 8.926984
+"trailingEps": 3.13,
+"trailingPE": 8.984026
 },
 "MWET4": {
 "_em": "2026-12-11",
@@ -2482,7 +2482,7 @@
 "industry": "Shell Companies",
 "longName": "Nordon Indústrias Metalúrgicas S/A",
 "marketCap": 7416065,
-"priceToBook": -0.03988036,
+"priceToBook": -0.040293567,
 "profitMargins": 0.0,
 "returnOnEquity": null,
 "sector": "Financial Services",
@@ -2531,8 +2531,8 @@
 "profitMargins": 0.1711,
 "returnOnEquity": 0.30681,
 "sector": "Healthcare",
-"trailingEps": 4.39,
-"trailingPE": 5.876993
+"trailingEps": 4.7,
+"trailingPE": 5.489362
 },
 "OIBR3": {
 "_em": "2026-12-11",
@@ -2651,8 +2651,8 @@
 "profitMargins": 0.23803,
 "returnOnEquity": 0.30236998,
 "sector": "Energy",
-"trailingEps": 11.01,
-"trailingPE": 3.6139872
+"trailingEps": 11.22,
+"trailingPE": 3.5463457
 },
 "PGMN3": {
 "_em": "2026-12-11",
@@ -2711,8 +2711,8 @@
 "profitMargins": 0.08618,
 "returnOnEquity": 0.31768,
 "sector": "Real Estate",
-"trailingEps": 1.38,
-"trailingPE": 3.094203
+"trailingEps": 1.61,
+"trailingPE": 2.652174
 },
 "PMAM3": {
 "_em": "2026-12-11",
@@ -2722,12 +2722,12 @@
 "industry": "Copper",
 "longName": "Paranapanema S.A.",
 "marketCap": 548285248,
-"priceToBook": -0.0049461625,
+"priceToBook": -0.020287141,
 "profitMargins": 7.96247,
 "returnOnEquity": null,
 "sector": "Basic Materials",
-"trailingEps": -10.38,
-"trailingPE": null
+"trailingEps": 2.91,
+"trailingPE": 0.044673536
 },
 "PNVL3": {
 "_em": "2026-12-11",
@@ -2767,12 +2767,12 @@
 "industry": "Computer Hardware",
 "longName": "Positivo Tecnologia S.A.",
 "marketCap": 450029888,
-"priceToBook": 0.2870771,
+"priceToBook": 0.28904304,
 "profitMargins": 0.0052300002,
 "returnOnEquity": 0.01228,
 "sector": "Technology",
-"trailingEps": 0.09,
-"trailingPE": 36.11111
+"trailingEps": 0.08,
+"trailingPE": 40.625
 },
 "PRIO3": {
 "_em": "2026-12-11",
@@ -2846,8 +2846,8 @@
 "profitMargins": 0.027379999,
 "returnOnEquity": 0.19725001,
 "sector": "Healthcare",
-"trailingEps": 0.78,
-"trailingPE": 20.21795
+"trailingEps": 0.75,
+"trailingPE": 21.026667
 },
 "RAIL3": {
 "_em": "2026-12-11",
@@ -2917,7 +2917,7 @@
 "industry": "Specialty Industrial Machinery",
 "longName": "Recrusul S/A",
 "marketCap": 15274701,
-"priceToBook": -0.67415726,
+"priceToBook": -0.48730963,
 "profitMargins": 0.0,
 "returnOnEquity": null,
 "sector": "Industrials",
@@ -2946,7 +2946,7 @@
 "enterpriseToEbitda": 3.248,
 "industry": "Oil & Gas E&P",
 "longName": "Petroreconcavo S.A.",
-"marketCap": 2685361152,
+"marketCap": 2681032704,
 "priceToBook": 0.6070054,
 "profitMargins": 0.20561,
 "returnOnEquity": 0.13648,
@@ -2966,8 +2966,8 @@
 "profitMargins": 0.08957,
 "returnOnEquity": 0.16275999,
 "sector": "Industrials",
-"trailingEps": 3.93,
-"trailingPE": 7.0254455
+"trailingEps": 3.95,
+"trailingPE": 6.9898734
 },
 "RIAA3": {
 "_em": "2026-12-11",
@@ -3037,7 +3037,7 @@
 "industry": "Auto Parts",
 "longName": "Metalúrgica Riosulense S.A.",
 "marketCap": 251932608,
-"priceToBook": 0.919446,
+"priceToBook": 0.78725666,
 "profitMargins": 0.14291,
 "returnOnEquity": 0.2023,
 "sector": "Consumer Cyclical",
@@ -3048,7 +3048,7 @@
 "_em": "2026-12-11",
 "currentPrice": 0.57,
 "debtToEquity": null,
-"enterpriseToEbitda": -0.523,
+"enterpriseToEbitda": -0.063,
 "industry": "Specialty Business Services",
 "longName": "Revee S.A.",
 "marketCap": 68465552,
@@ -3131,7 +3131,7 @@
 "profitMargins": -0.62175,
 "returnOnEquity": -0.118999995,
 "sector": "Real Estate",
-"trailingEps": -1.7,
+"trailingEps": -1.67,
 "trailingPE": null
 },
 "SEER3": {
@@ -3172,12 +3172,12 @@
 "industry": "Auto Parts",
 "longName": "Schulz S.A.",
 "marketCap": 1422651264,
-"priceToBook": 0.90992016,
+"priceToBook": 0.8924178,
 "profitMargins": 0.12944001,
 "returnOnEquity": 0.15537,
 "sector": "Consumer Cyclical",
-"trailingEps": 0.69,
-"trailingPE": 5.7826085
+"trailingEps": 0.7,
+"trailingPE": 5.7000003
 },
 "SIMH3": {
 "_em": "2026-12-11",
@@ -3266,8 +3266,8 @@
 "profitMargins": 0.15941,
 "returnOnEquity": 0.16201,
 "sector": "Basic Materials",
-"trailingEps": 6.73,
-"trailingPE": 7.552749
+"trailingEps": 6.55,
+"trailingPE": 7.7603054
 },
 "SYNE3": {
 "_em": "2026-12-11",
@@ -3326,7 +3326,7 @@
 "profitMargins": -0.51453,
 "returnOnEquity": -0.26567,
 "sector": "Real Estate",
-"trailingEps": -8.75,
+"trailingEps": -9.96,
 "trailingPE": null
 },
 "TECN3": {
@@ -3371,8 +3371,8 @@
 "profitMargins": 0.106809996,
 "returnOnEquity": 0.36356997,
 "sector": "Real Estate",
-"trailingEps": 4.01,
-"trailingPE": 3.7057354
+"trailingEps": 4.18,
+"trailingPE": 3.555024
 },
 "TFCO4": {
 "_em": "2026-12-11",
@@ -3427,11 +3427,11 @@
 "industry": "Specialty Retail",
 "longName": "Grupo Toky S.A.",
 "marketCap": 13711775,
-"priceToBook": 0.14075103,
+"priceToBook": 0.1407119,
 "profitMargins": -0.30602,
 "returnOnEquity": null,
 "sector": "Consumer Cyclical",
-"trailingEps": -93.29,
+"trailingEps": -124.48,
 "trailingPE": null
 },
 "TOTS3": {
@@ -3446,8 +3446,8 @@
 "profitMargins": 0.19993,
 "returnOnEquity": 0.16659,
 "sector": "Technology",
-"trailingEps": 1.44,
-"trailingPE": 21.54861
+"trailingEps": 1.45,
+"trailingPE": 21.4
 },
 "TPIS3": {
 "_em": "2026-12-11",
@@ -3461,7 +3461,7 @@
 "profitMargins": -0.39303002,
 "returnOnEquity": -0.66175,
 "sector": "Industrials",
-"trailingEps": -9.66,
+"trailingEps": -10.6,
 "trailingPE": null
 },
 "TRIS3": {
@@ -3487,12 +3487,12 @@
 "industry": "Agricultural Inputs",
 "longName": "Três Tentos Agroindustrial S/A",
 "marketCap": 5382372352,
-"priceToBook": 1.0327287,
+"priceToBook": 1.0332246,
 "profitMargins": 0.03083,
 "returnOnEquity": 0.11725,
 "sector": "Basic Materials",
-"trailingEps": 1.14,
-"trailingPE": 9.438597
+"trailingEps": 1.15,
+"trailingPE": 9.356523
 },
 "TUPY3": {
 "_em": "2026-12-11",
@@ -3517,7 +3517,7 @@
 "industry": "Textile Manufacturing",
 "longName": "Têxtil Renauxview S.A.",
 "marketCap": 7411147,
-"priceToBook": -0.018608432,
+"priceToBook": -0.016838275,
 "profitMargins": -0.65478,
 "returnOnEquity": null,
 "sector": "Consumer Cyclical",
@@ -3591,7 +3591,7 @@
 "enterpriseToEbitda": 3.931,
 "industry": "Rental & Leasing Services",
 "longName": "Vamos Locação de Caminhões, Máquinas e Equipamentos S.A.",
-"marketCap": 3359786496,
+"marketCap": 3360023808,
 "priceToBook": 0.97310686,
 "profitMargins": 0.066479996,
 "returnOnEquity": 0.13686,
@@ -3622,7 +3622,7 @@
 "industry": "Agricultural Inputs",
 "longName": "Vittia S.A.",
 "marketCap": 390379456,
-"priceToBook": 0.6424792,
+"priceToBook": 0.63829786,
 "profitMargins": 0.077259995,
 "returnOnEquity": 0.09596,
 "sector": "Basic Materials",
@@ -3671,8 +3671,8 @@
 "profitMargins": 0.11404,
 "returnOnEquity": 0.10606,
 "sector": "Communication Services",
-"trailingEps": 2.23,
-"trailingPE": 15.654708
+"trailingEps": 2.24,
+"trailingPE": 15.584822
 },
 "VLID3": {
 "_em": "2026-12-11",
@@ -3761,8 +3761,8 @@
 "profitMargins": 0.15395,
 "returnOnEquity": 0.29878,
 "sector": "Industrials",
-"trailingEps": 1.49,
-"trailingPE": 31.865772
+"trailingEps": 1.5,
+"trailingPE": 31.653334
 },
 "WEST3": {
 "_em": "2026-12-11",
