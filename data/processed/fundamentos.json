@@ -444,7 +444,7 @@
 "marketCap": 82436841472,
 "priceToBook": 0.45257944,
 "profitMargins": 0.2133,
-"returnOnEquity": null,
+"returnOnEquity": 0.09776,
 "sector": "Financial Services",
 "trailingEps": 1.93,
 "trailingPE": 7.4818654
@@ -2661,13 +2661,13 @@
 "enterpriseToEbitda": 5.9,
 "industry": "Pharmaceutical Retailers",
 "longName": "Empreendimentos Pague Menos S.A.",
-"marketCap": 1720960384,
+"marketCap": 1740411136,
 "priceToBook": 0.49210584,
 "profitMargins": 0.02185,
 "returnOnEquity": 0.10888,
 "sector": "Healthcare",
-"trailingEps": 0.51,
-"trailingPE": 4.7058825
+"trailingEps": 0.5,
+"trailingPE": 4.8
 },
 "PINE4": {
 "_em": "2026-12-23",
